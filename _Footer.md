@@ -1,0 +1,1 @@
+IMPORTANTE: Si tienes cualquier problema/duda en el proceso, no dudes en [ponernos una issue](https://github.com/sparta15/PicnicCodeBot/issues/new) en este repositorio para que te ayudemos. 🙂
